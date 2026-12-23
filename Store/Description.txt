@@ -1,0 +1,15 @@
+Circle the button that’s hard to find. Underline the label that needs a rewrite. Add a note about what should change, then paste the whole review into your coding agent’s chat.
+
+DXD Proof keeps each screenshot, drawing, and note together. Pick several images from Photos or Files, give each one a title, and put them in the order you want someone to read them.
+
+MARK UP THE DETAILS
+Draw with your finger or Apple Pencil on a compatible iPad. Pinch to zoom in, highlight a detail, or erase a stroke. Your original screenshots stay untouched.
+
+SHARE THE REVIEW
+• Copy a single image with up to 12 numbered screenshots and their notes.
+• Switch to smaller groups for a closer look at each screen.
+• Copy the notes as Markdown for a text prompt.
+• Share separate annotated images and a matching Markdown file with your team.
+
+KEEP WORKING OFFLINE
+Reviews are saved on your device. Reopen them to change a note or add another screenshot. No account is required. You choose when and where to share your work.

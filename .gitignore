@@ -1,0 +1,11 @@
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.ipa
+dist/
+MEMORY.md
+Store/ReviewNotes.txt
+Store/REVIEW-2.1.md
+Store/Samples/
